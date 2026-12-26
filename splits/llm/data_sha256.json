@@ -1,0 +1,14 @@
+{
+ "translation/fr_en.json": "eac982cbd3438c7a2b0c48fb1b545490db3bcaed22759dcd17e7d2c4207ad565",
+ "translation/es_en.json": "4c4d296da7bf52b9c60201c507f606829a13ecac596c4e81acbe9cdce63b0944",
+ "translation/en_fr.json": "0daf03f180f96d09c8e8e067be2651450dfbac7e735c1795cdfe36a7515a8b25",
+ "translation/en_es.json": "e53e8f89563278ccbac209b46cc7d0f7f8f26669b3a33823ac9979d791c018ef",
+ "linguistic/present_simple_gerund.json": "1365912fff02f814e7c489a2a7f3d0141ee028d4e6bf68116650fa6622f583ad",
+ "linguistic/present_simple_past_simple.json": "6934c0d2cb620e38680d6afc27d48939ca04d329f8edf924e2a74d3062cb624b",
+ "linguistic/plural_singular.json": "16eaceee1f809c971bafbeb73b9c166343763fd50b6b9340fb48051370d3a5c7",
+ "linguistic/antonyms.json": "d1af260807dd5140dacb246a5ef2c3afedc3054b7dfd6ae7a2127f8e2bbe50c0",
+ "knowledge/country_capital.json": "320311016d0a95460441a06935f23155d0236592039e92b5414401d025423aee",
+ "knowledge/person_language.json": "909d57fe2393b78f0f974eda459d822625e02a777b02dfcc0ead3a9156e31f55",
+ "knowledge/location_continent.json": "39a4a55bb11f825763860d8c8e2a6b7e0b9d54226716130c8cfda7cd6fb486fe",
+ "knowledge/location_religion.json": "a9ee3614ef985ae1669faf3972e58e25b1e270c7a9a1ea7ea8d4649bbdd457f8"
+}

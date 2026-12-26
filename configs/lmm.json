@@ -1,0 +1,13 @@
+{
+  "common": {"epochs": 5, "weight_decay": 0.001, "dtype": "float16", "beams": 3},
+  "llava": {
+    "vqav2": {"lr": 0.001, "shots": 4, "batch_pairs": 4},
+    "okvqa": {"lr": 0.003, "shots": 1, "batch_pairs": 4},
+    "coco": {"lr": 0.003, "shots": 8, "batch_pairs": 16, "keep_sources_in_memory": false}
+  },
+  "idefics2": {
+    "vqav2": {"lr": 0.001, "shots": 4, "batch_pairs": 4},
+    "okvqa": {"lr": 0.001, "shots": 1, "batch_pairs": 4},
+    "coco": {"lr": 0.003, "shots": 8, "batch_pairs": 4}
+  }
+}
